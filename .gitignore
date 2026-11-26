@@ -1,0 +1,12 @@
+# Compiled class files
+bin/
+*.class
+
+# SQLite Database and binary backup generated at runtime
+*.db
+*.dat
+
+# Temporary or OS files
+.DS_Store
+Thumbs.db
+*.log
