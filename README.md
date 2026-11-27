@@ -13,63 +13,57 @@
 
 ---
 
-## ⚡ Super Easy Quick Start Guide (Run from Terminal)
-
-Follow these simple steps to download and run the project immediately on any Windows, Mac, or Linux computer.
+## ⚡ Quick Start Guide (Run from Terminal)
 
 ### Prerequisites
-- Make sure **Java (JDK 17 or newer)** is installed. You can check by running `javac -version` in your terminal.
+- Make sure **Java (JDK 17 or newer)** is installed. Verify with `javac -version`.
 
 ---
 
-### Step 1: Open Terminal / PowerShell
+### 🟢 If the project is ALREADY on your computer:
+Just navigate directly to the project folder and launch:
 
-Open **Command Prompt** or **PowerShell** on your computer.
+```powershell
+cd C:\Users\devar\OneDrive\Desktop\RideLink\jp
+java -cp "bin;sqlite-jdbc-3.49.1.0.jar" RideLink
+```
 
 ---
 
-### Step 2: Clone the Project & Enter the Folder
+### 🔵 If cloning on a NEW computer (e.g. Teacher's or Friend's PC):
 
-Copy and paste these commands into your terminal:
+#### Step 1: Open Terminal / PowerShell and go to Desktop
+*(Important: Never run inside `C:\Windows\System32`)*
+```powershell
+cd ~/Desktop
+```
+*(Or on Windows: `cd $HOME\Desktop`)*
 
+#### Step 2: Clone the Project & Enter Folder
 ```bash
 git clone https://github.com/devzx0101/RideLink.git
 cd RideLink/jp
 ```
 
----
-
-### Step 3: Compile the Project
-
-Run this exact command to compile the Java code:
-
-- **Windows (Command Prompt / PowerShell):**
+#### Step 3: Compile
+- **Windows:**
   ```powershell
   javac -d bin -cp ".;sqlite-jdbc-3.49.1.0.jar" RideLink.java
   ```
-
 - **Mac / Linux:**
   ```bash
   javac -d bin -cp ".:sqlite-jdbc-3.49.1.0.jar" RideLink.java
   ```
 
----
-
-### Step 4: Open & Launch the Application
-
-Run this command to open the application window:
-
-- **Windows (Command Prompt / PowerShell):**
+#### Step 4: Launch
+- **Windows:**
   ```powershell
   java -cp "bin;sqlite-jdbc-3.49.1.0.jar" RideLink
   ```
-
 - **Mac / Linux:**
   ```bash
   java -cp "bin:sqlite-jdbc-3.49.1.0.jar" RideLink
   ```
-
-🎉 **That's it!** The RideLink application window will immediately pop open on your screen with the live radar map, dispatch controls, and database ready to use.
 
 ---
 
